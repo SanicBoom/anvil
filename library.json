@@ -1,0 +1,17 @@
+{
+  "name": "anvil",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "hit1_v1_rr1": "Anvil_Hit1_v1_rr1_Mid.wav",
+    "hit1_v2_rr1": "Anvil_Hit1_v2_rr1_Mid.wav",
+    "hit1_v3_rr1": "Anvil_Hit1_v3_rr1_Mid.wav",
+    "hit2_v1_rr1": "Anvil_Hit2_v1_rr1_Mid.wav",
+    "hit2_v2_rr1": "Anvil_Hit2_v2_rr1_Mid.wav",
+    "hit2_v3_rr1": "Anvil_Hit2_v3_rr1_Mid.wav",
+    "hit3_v1_rr1": "Anvil_Hit3_v1_rr1_Mid.wav",
+    "hit3_v2_rr1": "Anvil_Hit3_v2_rr1_Mid.wav",
+    "hit3_v3_rr1": "Anvil_Hit3_v3_rr1_Mid.wav"
+  }
+}
